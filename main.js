@@ -102,9 +102,9 @@ async function main() {
         printYellow("开始领取VIP...")
         let claimCount = 0
         let claimTotal = 0
-        for (let i = 1; i <= 8; i++) {
+        for (let i = 1; i <= 1; i++) {
           // ad获取vip
-          const ad = await send(`/youth/vip?timestrap=${Date.now()}`, "GET", headers)
+          const ad = await send(`/youth/day/vip?timestrap=${Date.now()}`, "GET", headers)
           claimTotal = i
           if (ad.status === 1) {
             printGreen(`第${i}次领取成功`)
